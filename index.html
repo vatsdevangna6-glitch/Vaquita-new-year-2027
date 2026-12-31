@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027, Vaquita 🐋</title>
+<style>
+  :root{--cream:#fff7e9;--gold:#f7d78a;--ink:#243044;--berry:#8b3449;--pine:#173b3a}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--cream);background:#102b35;overflow-x:hidden}
+  button,a{font:inherit}
+  .scene{position:relative;min-height:100vh;isolation:isolate;background:linear-gradient(180deg,rgba(7,24,38,.38),rgba(8,30,39,.86)),radial-gradient(ellipse at 50% 5%,#476778 0,#193c4b 42%,#0b202c 100%);overflow:hidden}
+  .scene:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.32;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:46px 46px}
+  .lights{position:absolute;top:0;left:0;width:100%;height:92px;display:flex;justify-content:space-around;z-index:2;pointer-events:none}
+  .lights:before{content:"";position:absolute;top:13px;left:-2%;width:104%;height:48px;border-top:2px solid rgba(235,218,168,.7);border-radius:50%}
+  .bulb{position:relative;margin-top:24px;width:11px;height:17px;border-radius:50% 50% 45% 45%;background:#ffe6a1;box-shadow:0 0 9px 4px #ffdc83,0 0 25px 8px rgba(255,210,112,.45);animation:twinkle 2s infinite alternate}
+  .bulb:nth-child(3n){background:#d8f4ee;box-shadow:0 0 9px 4px #c9fff0,0 0 25px 8px rgba(152,255,229,.35);animation-delay:.7s}
+  .bulb:nth-child(2n){animation-delay:1.2s}
+  @keyframes twinkle{to{opacity:.5;filter:brightness(.7)}}
+  .snow{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+  .flake{position:absolute;top:-20px;color:#fff;opacity:.85;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+  @keyframes fall{to{transform:translate3d(35px,110vh,0) rotate(360deg)}}
+  .wrap{position:relative;z-index:3;width:min(960px,92vw);margin:auto;padding:120px 0 70px;text-align:center}
+  .eyebrow{letter-spacing:.28em;text-transform:uppercase;font:600 .72rem Arial,sans-serif;color:#d9e7e6}
+  h1{font-size:clamp(2.5rem,7vw,5.7rem);line-height:1.08;margin:22px auto 16px;color:#fff8e9;text-shadow:0 5px 25px rgba(0,0,0,.35);animation:float 4s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .subtitle{font-size:clamp(1rem,2.4vw,1.25rem);color:#e2e9e5;margin:0 auto 30px;max-width:600px;line-height:1.6}
+  .primary{border:1px solid rgba(255,232,184,.8);border-radius:999px;padding:13px 27px;background:linear-gradient(135deg,#f8dfaa,#d9b66e);color:#26313a;cursor:pointer;box-shadow:0 8px 28px #0004;transition:.2s}
+  .primary:hover{transform:translateY(-3px);box-shadow:0 12px 32px #0006}
+  .hidden{display:none!important}
+  #home{display:block}
+  #inside{padding-top:75px}
+  .section-heading{font-size:clamp(2rem,5vw,3.3rem);margin:12px 0;color:#fff4dc}
+  .intro{color:#d9e5e1;line-height:1.6;margin:0 auto 32px}
+  .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;text-align:left}
+  .tile{min-height:155px;padding:24px;border:1px solid rgba(255,232,184,.32);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.055));backdrop-filter:blur(9px);color:var(--cream);cursor:pointer;transition:.25s;box-shadow:0 12px 30px #0002}
+  .tile:hover{transform:translateY(-5px);border-color:#f7d78a;background:rgba(255,255,255,.16)}
+  .tile .emoji{font-size:2rem;display:block;margin-bottom:13px}
+  .tile strong{font-size:1.35rem;font-weight:normal;display:block;margin-bottom:7px}
+  .tile small{font: .85rem Arial,sans-serif;color:#c9d9d5;line-height:1.4}
+  .back{margin:30px 0 0;background:transparent;border:1px solid #d9c58e;color:#f9e9c5;border-radius:99px;padding:10px 20px;cursor:pointer}
+  .panel{max-width:760px;margin:24px auto 0;padding:30px;border-radius:20px;background:rgba(255,249,235,.96);color:#26323a;box-shadow:0 22px 70px #0006;text-align:left}
+  .panel h2{text-align:center;color:#7b3545;font-size:2rem;margin:0 0 20px}
+  .letter-card{max-width:520px;margin:28px auto 0;padding:34px 24px;text-align:center;color:#593e2c;background:linear-gradient(135deg,#f4e5c5,#dfc89c);border:1px solid #c4a879;box-shadow:0 15px 35px #0005;transform:rotate(-1deg);position:relative}
+  .letter-card:before{content:"";position:absolute;inset:9px;border:1px solid #b89b6c;pointer-events:none}
+  .letter-card .seal{font-size:2.3rem;margin:8px}
+  .letter-card h3{font-size:1.7rem;margin:5px}
+  .letter-card p{font-style:italic}
+  .letter-body{white-space:pre-line;line-height:1.85;font-size:1.04rem}
+  .letter-body p{margin:0 0 16px}
+  .song-panel{text-align:center}
+  .song-art{width:130px;height:130px;border-radius:50%;margin:8px auto 22px;display:grid;place-items:center;font-size:3rem;background:radial-gradient(circle,#f7dfa8,#a76c52 68%,#533b40);box-shadow:0 0 0 9px #ead8b5,0 12px 30px #0003}
+  .spotify{display:inline-block;margin-top:18px;padding:13px 22px;border-radius:99px;background:#1db954;color:white;text-decoration:none;font:600 .95rem Arial,sans-serif}
+  .timeline{display:grid;gap:14px}
+  .moment{padding:17px 18px;border-left:3px solid #b77b5a;background:#f4ead8;border-radius:0 12px 12px 0;line-height:1.6}
+  .moment b{color:#793b46}
+  .resolution{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+  .resolution li{padding:17px 18px;background:#f4ead8;border-radius:12px;line-height:1.6}
+  .resolution span{font-size:1.4rem;margin-right:10px}
+  .closing{margin:42px auto 0;max-width:700px;color:#fff0cf;font-size:clamp(1.3rem,3vw,2rem);line-height:1.5}
+  .tiny{font: .78rem Arial,sans-serif;color:#c6d7d2;margin-top:14px}
+  @media(max-width:620px){.wrap{padding-top:105px}.cards{grid-template-columns:1fr}.tile{min-height:130px}.panel{padding:22px 18px}.letter-body{font-size:.98rem}}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="lights" aria-hidden="true">
+    <i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i>
+  </div>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <main class="wrap" id="home">
+    <div class="eyebrow">A little winter magic, just for you</div>
+    <h1>Happy New Year 2027<br>to Vaquita 🐋</h1>
+    <p class="subtitle">May this year bring you laughter, lovely surprises, new memories and all the good things you deserve. ✨</p>
+    <button class="primary" id="keepGoing">Keep Going&nbsp; ✨</button>
+    <div class="tiny">Made with warmth by your Panda 🐼</div>
+  </main>
+
+  <main class="wrap hidden" id="inside">
+    <div class="eyebrow">A new chapter, same lovely bond</div>
+    <h2 class="section-heading">For my Vaquita 🐋</h2>
+    <p class="intro">A few little things to celebrate our three years of being us. 🧿</p>
+    <div class="cards">
+      <button class="tile" data-open="letter"><span class="emoji">💌</span><strong>A letter</strong><small>A few words from your Panda, sealed with love.</small></button>
+      <button class="tile" data-open="song"><span class="emoji">🎶</span><strong>A song that reminds me of you</strong><small>Press play and let the music do its thing.</small></button>
+      <button class="tile" data-open="journey"><span class="emoji">🧭</span><strong>Summary of our journey</strong><small>Three years, countless little moments.</small></button>
+      <button class="tile" data-open="resolution"><span class="emoji">✨</span><strong>Our New Year's resolution</strong><small>Some plans for more fun in the year ahead.</small></button>
+    </div>
+    <div id="content" class="hidden"></div>
+    <p class="closing">Here's to another year of friendship, laughter and beautiful memories. Happy New Year once again, Vaquita! 🐋🎆</p>
+    <button class="back" id="backHome">← Back to the beginning</button>
+  </main>
+</div>
+<script>
+const snow = document.getElementById('snow');
+for(let i=0;i<65;i++){
+  const f=document.createElement('span'); f.className='flake'; f.textContent=Math.random()>.5?'❄':'·';
+  f.style.left=Math.random()*100+'%'; f.style.fontSize=(8+Math.random()*15)+'px';
+  f.style.animationDuration=(7+Math.random()*13)+'s'; f.style.animationDelay=(-Math.random()*18)+'s';
+  snow.appendChild(f);
+}
+const home=document.getElementById('home'), inside=document.getElementById('inside'), content=document.getElementById('content');
+document.getElementById('keepGoing').addEventListener('click',()=>{home.classList.add('hidden');inside.classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});});
+document.getElementById('backHome').addEventListener('click',()=>{inside.classList.add('hidden');content.classList.add('hidden');home.classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});});
+const letter=`My dear Vaquita 🐋,
+
+I'm so glad that one more year has been added to our friendship and many more to come.
+
+I can't believe that it's been 3 whole years now since we got to know each other and became friends and above all brother & sister ✨🧿🪬.
+
+You were, are and always will be the Vaquita 🐋 of this Panda 🐼. IK I remain disappear most of the times but never once did I forgot about your existence and never once did I not cherish our bond 🫶🥹🧿🪬✨.
+
+It's like yesterday when we got to meet each other through that group and us talking casually while both of us had no idea about it then that we would turn out to be able to develop such a genuine and lovable bond of a bro & sis.
+
+Yeah, I agree that you do annoy me with your sarcastic words but at the same time it is you who makes me laugh on days when I am not feeling like doing anything.
+
+I can't even explain it about how grateful I am to have you in my life. 🙏😭🧿🪬✨
+
+And I wish that our friendship will become even more stronger in the upcoming years 😃🫂.
+
+HAPPY NEW YEAR TO MY VAQUITA BROTHER 🐋✨
+
+Your Panda 🐼`;
+const views={
+ letter:`<div class="letter-card"><div class="seal">✉️</div><h3>A little letter for you</h3><p>Carefully folded, warmly meant.</p><button class="primary" id="openLetter">Open me 💌</button></div>`,
+ song:`<div class="panel song-panel"><h2>A song for you 🎧</h2><div class="song-art">♫</div><p>Some songs just end up carrying a person, a memory or a feeling. This one made me think of you. 🐋</p><a class="spotify" href="https://open.spotify.com/track/3f26GAn3yOXfoclLyN8AdD?si=WpNNVoUBRVqWcWnHq0WkUQ&utm_source=copy-link&sci=spotify%3Acard-config%3A0Ca3QHBciAx6YCUDeBEZt9" target="_blank" rel="noopener">Listen on Spotify ↗</a></div>`,
+ journey:`<div class="panel"><h2>Our little journey 🧭</h2><div class="timeline"><div class="moment"><b>It started with a group…</b><br>Just two people talking casually, with absolutely no idea what a lovely bond was beginning.</div><div class="moment"><b>From friends to bro & sis ✨</b><br>Somewhere along the way, casual conversations turned into a genuine connection built on trust, care and plenty of sarcasm.</div><div class="moment"><b>Three years and counting 🫶</b><br>Even when Panda disappears for a bit, the bond stays cherished. There are laughs on difficult days, memories to look back on and many more still waiting to happen.</div><div class="moment"><b>And the story continues…</b><br>One more year, a stronger bond, and a whole lot of masti ahead. 🐼🐋</div></div></div>`,
+ resolution:`<div class="panel"><h2>Our 2027 resolutions ✨</h2><ul class="resolution"><li><span>📞</span><b>First and foremost:</b> Talk to you over a call — because apparently that's quite the mission for you 😂</li><li><span>🎉</span><b>Make more memories:</b> More masti together, whether it's virtual masti or IRL masti. The location doesn't matter; the fun does!</li><li><span>🎮</span><b>Play a game together:</b> It's about time we pick a game, team up and make some chaotic memories.</li></ul><p style="text-align:center;margin:22px 0 0;color:#793b46">Deal? 🤝🐋🐼</p></div>`
+};
+function showPanel(key){
+ content.innerHTML=views[key];content.classList.remove('hidden');
+ if(key==='letter') document.getElementById('openLetter').addEventListener('click',()=>{
+   content.innerHTML=`<article class="panel"><h2>For my Vaquita 🐋</h2><div class="letter-body">${letter.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').split('\n\n').map(p=>'<p>'+p.replaceAll('\n','<br>')+'</p>').join('')}</div></article>`;
+ });
+ content.scrollIntoView({behavior:'smooth',block:'start'});
+}
+document.querySelectorAll('.tile').forEach(tile=>tile.addEventListener('click',()=>showPanel(tile.dataset.open)));
+</script>
+</body>
+</html>
